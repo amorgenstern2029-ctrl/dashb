@@ -1,8 +1,9 @@
+
 :root {
   --font-dseg7: "DSEG7 Classic";
   --font-kode: "Kode Mono";
-  color: #f4f7f2;
-  background: #000;
+  color: #f1f5f9;
+  background: #070b14;
   font-family: "Kode Mono", "Courier New", monospace;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -39,7 +40,7 @@ body,
   min-height: 100%;
   margin: 0;
   overflow: hidden;
-  background: #000;
+  background: #070b14;
 }
 
 button {
@@ -51,7 +52,7 @@ button {
   width: 100vw;
   height: 100vh;
   overflow: hidden;
-  background: #000;
+  background: #070b14;
   touch-action: none;
   user-select: none;
 }
@@ -60,7 +61,7 @@ button {
   display: block;
   width: 100%;
   height: 100%;
-  background: #000;
+  background: #070b14;
 }
 
 .segments-menu {
@@ -71,10 +72,11 @@ button {
   width: min(320px, calc(100% - 32px));
   max-height: min(70%, 420px);
   overflow-y: auto;
-  padding: 10px;
-  border: 1px solid rgb(244 247 242 / 50%);
-  background: rgb(72 76 72 / 94%);
-  box-shadow: 0 0 24px rgb(244 247 242 / 24%);
+  padding: 12px;
+  border: 1px solid #168bff;
+  border-radius: 12px;
+  background: rgb(10 18 34 / 96%);
+  box-shadow: 0 0 24px rgb(0 119 255 / 22%);
   transform: translate(-50%, -50%);
 }
 
@@ -82,9 +84,10 @@ button {
   display: block;
   width: 100%;
   padding: 10px 12px;
-  border: 1px solid rgb(244 247 242 / 30%);
-  background: rgb(0 0 0 / 22%);
-  color: #f4f7f2;
+  border: 1px solid rgb(56 189 248 / 35%);
+  border-radius: 7px;
+  background: #111c2d;
+  color: #f1f5f9;
   font-size: clamp(10px, 1.8vmin, 14px);
   letter-spacing: 0.08em;
   text-align: left;
@@ -92,7 +95,8 @@ button {
 }
 
 .segments-menu-button:hover {
-  background: rgb(0 0 0 / 36%);
+  background: #17345a;
+  border-color: #38bdf8;
 }
 
 @media (orientation: portrait) {
